@@ -8,10 +8,10 @@
   <array>
     <string>/usr/bin/python3</string>
     <string>-B</string>
-    <string>/Users/a123/Desktop/7天股票交易实验/06-程序脚本-scripts/run_observation.py</string>
+    <string>/path/to/7-day-stock-paper-trading/06-程序脚本-scripts/run_observation.py</string>
   </array>
   <key>WorkingDirectory</key>
-  <string>/Users/a123/Desktop/7天股票交易实验</string>
+  <string>/path/to/7-day-stock-paper-trading</string>
   <key>StartInterval</key>
   <integer>300</integer>
   <key>RunAtLoad</key>

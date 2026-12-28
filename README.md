@@ -22,6 +22,7 @@
 | `06-程序脚本-scripts` | 开发者 | 只读连接、调度器和 paper trading 引擎 |
 | `07-自动测试-tests` | 开发者 | 安全边界、账本、调度和恢复测试 |
 | `08-参考资料-references` | 研究者 | 原始 PDF 等参考材料，不作为当前运行指令 |
+| `09-每日中文报告-daily-reports` | 所有人 | 每个交易日的中文报告 |
 | `10-API密钥-仅本地-local-secrets` | 账户所有者 | 本地 API 配置；真实密钥禁止提交或分享 |
 
 根目录的 `AGENTS.md` 和 `AGENTS.zh-CN.md` 是 AI 必读运行规则，不能移入其他目录。`.github/` 保存 GitHub Actions 工作流。
@@ -38,7 +39,8 @@
 ## 常用命令
 
 ```bash
-cd "/Users/a123/Desktop/7天股票交易实验"
+git clone https://github.com/yomislight/7-day-stock-paper-trading.git
+cd 7-day-stock-paper-trading
 
 # 检查 Binance 只读连接
 python3 -B "06-程序脚本-scripts/binance_readiness_check.py" --update-readiness

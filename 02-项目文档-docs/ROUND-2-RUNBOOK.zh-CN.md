@@ -39,7 +39,7 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.yomi.seven-day-tradi
 ## 怎样判断跑满
 
 ```bash
-cd "/Users/a123/Desktop/7天股票交易实验"
+cd "/path/to/7-day-stock-paper-trading"
 python3 -B 06-程序脚本-scripts/experiment_status.py
 ```
 

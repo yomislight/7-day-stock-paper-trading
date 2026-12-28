@@ -4,7 +4,7 @@
 
 ## 当前安排
 
-项目目录为 `/Users/a123/Desktop/7天股票交易实验`，任务返回当前实验会话。America/Chicago 时间每日 07:45、08:35、11:00、13:00、14:15、14:45；第二轮七天日期见 [schedule.json](schedule.json) 及 [中文版](schedule.zh-CN.json)，共 42 个时点，迟到容差 30 分钟。六个时点分别使用独立 GPT heartbeat，本机 launchd 每 5 分钟提供只读兜底；GitHub 托管 Runner 仍受 Binance HTTP 451 限制。
+项目目录为 `/path/to/7-day-stock-paper-trading`，任务返回当前实验会话。America/Chicago 时间每日 07:45、08:35、11:00、13:00、14:15、14:45；第二轮七天日期见 [schedule.json](schedule.json) 及 [中文版](schedule.zh-CN.json)，共 42 个时点，迟到容差 30 分钟。六个时点分别使用独立 GPT heartbeat，本机 launchd 每 5 分钟提供只读兜底；GitHub 托管 Runner 仍受 Binance HTTP 451 限制。
 
 ## 任务文案
 

@@ -1,6 +1,6 @@
 # Seven-Day Stock Trading Experiment
 
-Project directory: `/Users/a123/Desktop/7天股票交易实验`.
+Project directory: `/path/to/7-day-stock-paper-trading`.
 
 This is a Binance Stocks research and local paper-trading experiment. Read-only authentication, execution journaling and the local paper ledger are implemented. Live trading remains disabled.
 

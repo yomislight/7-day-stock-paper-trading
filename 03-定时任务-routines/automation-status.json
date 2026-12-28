@@ -1,6 +1,6 @@
 {
   "status": "round_2_gpt_heartbeats_active_local_fallback_waiting_for_macos_privacy_permission",
-  "project_path": "/Users/a123/Desktop/7天股票交易实验",
+  "project_path": "/path/to/7-day-stock-paper-trading",
   "timezone": "America/Chicago",
   "experiment_round": 2,
   "planned_checks": 42,
