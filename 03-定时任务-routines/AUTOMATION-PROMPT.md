@@ -4,7 +4,7 @@ This is the checked-in companion to the active GPT heartbeat. See [automation-st
 
 ## Active Schedule
 
-Use `/Users/a123/Desktop/7天股票交易实验` and return to the existing experiment conversation. Six America/Chicago checks: 07:45, 08:35, 11:00, 13:00, 14:15 and 14:45. Round-two dates are in [schedule.json](schedule.json) and its [Chinese companion](schedule.zh-CN.json): 42 occurrences and a 30-minute late-start tolerance. Each slot has an independent GPT heartbeat, while local launchd polls every five minutes as a read-only fallback. The GitHub-hosted runner remains blocked by Binance HTTP 451.
+Use `/path/to/7-day-stock-paper-trading` and return to the existing experiment conversation. Six America/Chicago checks: 07:45, 08:35, 11:00, 13:00, 14:15 and 14:45. Round-two dates are in [schedule.json](schedule.json) and its [Chinese companion](schedule.zh-CN.json): 42 occurrences and a 30-minute late-start tolerance. Each slot has an independent GPT heartbeat, while local launchd polls every five minutes as a read-only fallback. The GitHub-hosted runner remains blocked by Binance HTTP 451.
 
 ## Saved Prompt
 

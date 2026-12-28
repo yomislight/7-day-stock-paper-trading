@@ -4,7 +4,7 @@ Updated 2026-09-14. This captures relevant decisions, implementation, evidence a
 
 ## Agreed Direction
 
-All project changes belong in `/Users/a123/Desktop/7天股票交易实验`. Connect to actual Binance.com Stocks APIs using the dedicated local credential file. Real API connectivity is not live-order authorization. Alpaca is not in the runtime path because the user cannot complete its brokerage onboarding as a Japan resident. Keyless public five-minute bars may supplement paper research but are not official SIP data. Preserve both languages, keep six research checks per US trading day, and use SQLite for execution records and recovery.
+All project changes belong in `/path/to/7-day-stock-paper-trading`. Connect to actual Binance.com Stocks APIs using the dedicated local credential file. Real API connectivity is not live-order authorization. Alpaca is not in the runtime path because the user cannot complete its brokerage onboarding as a Japan resident. Keyless public five-minute bars may supplement paper research but are not official SIP data. Preserve both languages, keep six research checks per US trading day, and use SQLite for execution records and recovery.
 
 The user accepts experiment costs but did not specify new capital or risk figures. Existing paper limits remain 20 USDT capital, 10% maximum position, 0.5% single-trade risk and 2% daily risk. The v0.1 stop/fill document is not approved.
 

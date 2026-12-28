@@ -5,7 +5,7 @@
 - Local timestamp: 2026-09-15T10:50:06+09:00
 - U.S. Central timestamp: 2026-09-14T20:50:06-05:00
 - UTC timestamp: 2026-09-15T01:50:06Z
-- Working directory: `/Users/a123/Desktop/7天股票交易实验`
+- Working directory: `/path/to/7-day-stock-paper-trading`
 - Config file checked: `10-API密钥-仅本地-local-secrets/binance-api.env`
 - Mode: read-only readiness check
 - Orders/transfers/settings changes: none
